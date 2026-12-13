@@ -1,0 +1,1254 @@
+<!DOCTYPE html><html lang="vi"><head><meta charset="utf-8"><meta content="width=device-width, initial-scale=1.0" name="viewport"><meta content="web_dashboard" name="shell-type"><link href="https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:ital,wght@0,400;0,500;0,600;0,700;1,400&amp;display=swap" rel="stylesheet"><link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:opsz,wght,FILL,GRAD@20..48,100..700,0..1,-50..200" rel="stylesheet">
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet"><style>@layer base{html,body{margin:0;padding:0;}body{overscroll-behavior:none;}main>:first-child{margin-top:0!important;}main>:last-child{margin-bottom:0!important;}}::-webkit-scrollbar{display:none;}</style><script src="https://cdn.tailwindcss.com"></script><script id="tailwind-config">tailwind.config={darkMode:"class",theme:{extend:{colors:{"primary-container":"#c54b5c","on-secondary":"#ffffff","surface-tint":"#a83547","surface-container-highest":"#e4e2de","surface-container-low":"#f5f3ef","on-primary-container":"#fffbff","primary-fixed-dim":"#ffb2b8","surface-variant":"#e4e2de","on-primary":"#ffffff","inverse-primary":"#ffb2b8","primary-fixed":"#ffdadb","on-surface":"#1b1c1a","primary":"#a43245","on-tertiary-container":"#fffbff","surface":"#fbf9f5","surface-dim":"#dbdad6","surface-container":"#f0eeea","tertiary":"#bb0112","on-tertiary-fixed-variant":"#93000b","secondary-fixed":"#9af3e0","on-surface-variant":"#574143","error":"#ba1a1a","inverse-surface":"#30312e","background":"#fbf9f5","outline":"#8a7172","tertiary-fixed":"#ffdad6","on-error-container":"#93000a","on-secondary-container":"#007162","on-primary-fixed":"#40000e","surface-bright":"#fbf9f5","on-secondary-fixed-variant":"#005045","tertiary-fixed-dim":"#ffb4ab","secondary-container":"#9af3e0","on-background":"#1b1c1a","surface-container-lowest":"#ffffff","secondary":"#006b5d","surface-container-high":"#eae8e4","on-secondary-fixed":"#00201b","on-primary-fixed-variant":"#871c31","secondary-fixed-dim":"#7ed6c4","outline-variant":"#ddbfc1","tertiary-container":"#e02928","error-container":"#ffdad6","on-tertiary":"#ffffff","on-tertiary-fixed":"#410002","inverse-on-surface":"#f2f0ec","on-error":"#ffffff"},borderRadius:{"DEFAULT":"0.25rem","lg":"0.5rem","xl":"0.75rem","full":"9999px"},spacing:{"margin-mobile":"1rem","margin":"2rem","gutter-mobile":"0.75rem","gutter":"1rem","space-xs":"0.25rem","space-xl":"2.5rem","space-md":"1rem","space-sm":"0.5rem","space-lg":"1.5rem"},fontFamily:{"display-lg-mobile":["Plus Jakarta Sans"],"body-md":["Plus Jakarta Sans"],"display-lg":["Plus Jakarta Sans"],"label-md":["Plus Jakarta Sans"],"price-md":["Plus Jakarta Sans"],"price-lg":["Plus Jakarta Sans"],"title-md":["Plus Jakarta Sans"],"body-lg":["Plus Jakarta Sans"],"label-sm":["Plus Jakarta Sans"],"headline-md":["Plus Jakarta Sans"],"caption":["Plus Jakarta Sans"],"headline-lg-mobile":["Plus Jakarta Sans"],"headline-sm":["Plus Jakarta Sans"],"body-sm":["Plus Jakarta Sans"],"headline-lg":["Plus Jakarta Sans"]},fontSize:{"display-lg-mobile":["30px",{"lineHeight":"38px","letterSpacing":"-0.02em","fontWeight":"700"}],"body-md":["14px",{"lineHeight":"20px","fontWeight":"400"}],"display-lg":["40px",{"lineHeight":"48px","letterSpacing":"-0.02em","fontWeight":"700"}],"label-md":["12px",{"lineHeight":"16px","letterSpacing":"0.02em","fontWeight":"600"}],"price-md":["16px",{"lineHeight":"20px","fontWeight":"700"}],"price-lg":["22px",{"lineHeight":"26px","letterSpacing":"-0.01em","fontWeight":"700"}],"title-md":["16px",{"lineHeight":"22px","fontWeight":"600"}],"body-lg":["16px",{"lineHeight":"24px","fontWeight":"400"}],"label-sm":["11px",{"lineHeight":"14px","fontWeight":"500"}],"headline-md":["20px",{"lineHeight":"28px","letterSpacing":"-0.01em","fontWeight":"600"}],"caption":["10px",{"lineHeight":"14px","fontWeight":"500"}],"headline-lg-mobile":["22px",{"lineHeight":"30px","letterSpacing":"-0.01em","fontWeight":"700"}],"headline-sm":["18px",{"lineHeight":"24px","fontWeight":"600"}],"body-sm":["13px",{"lineHeight":"18px","fontWeight":"400"}],"headline-lg":["28px",{"lineHeight":"36px","letterSpacing":"-0.015em","fontWeight":"700"}]}}}}</script></head><body class="bg-surface font-body-md text-on-surface antialiased"><aside class="fixed left-0 top-0 h-full w-[260px] bg-surface-container-lowest z-50 flex flex-col justify-between shadow-[0_1px_8px_rgba(0,0,0,0.04)]"><div class="flex flex-col h-full overflow-hidden"><div class="h-16 px-space-md flex items-center justify-between bg-surface-container-lowest"><div class="flex items-center gap-space-sm"><div class="w-9 h-9 rounded-lg bg-primary flex items-center justify-center"><span class="material-symbols-outlined text-on-primary text-[20px]">health_and_safety</span></div><div class="flex flex-col"><div class="flex items-center gap-1.5"><span class="font-headline-sm text-headline-sm text-primary leading-none">BiboCare</span><span class="px-1.5 py-0.5 rounded-full bg-secondary-container text-on-secondary-container font-caption text-caption">Admin</span></div><span class="font-caption text-caption text-on-surface-variant leading-none mt-1">Admin • Ops</span></div></div></div><div class="flex-1 overflow-y-auto px-space-sm py-space-sm space-y-space-md"><div class="space-y-space-xs"><p class="px-space-sm font-label-sm text-label-sm text-on-surface-variant uppercase tracking-wider">Tổng quan</p><nav class="space-y-0.5" data-active-classes="bg-primary-container text-on-primary-container font-title-md"><a class="flex items-center justify-between px-space-sm py-2 rounded-lg text-on-surface-variant hover:bg-surface-container-high hover:text-on-surface transition-colors" data-path="dashboard" href="../t_ng_quan_qu_n_tr_bibocare_admin/index.html"><div class="flex items-center gap-space-sm"><span class="material-symbols-outlined text-[20px]">space_dashboard</span><span class="font-body-md text-body-md">Tổng quan</span></div></a></nav></div><div class="space-y-space-xs"><p class="px-space-sm font-label-sm text-label-sm text-on-surface-variant uppercase tracking-wider">Thương mại</p><nav class="space-y-0.5" data-active-classes="bg-primary-container text-on-primary-container font-title-md"><a class="flex items-center justify-between px-space-sm py-2 rounded-lg text-on-surface-variant hover:bg-surface-container-high hover:text-on-surface transition-colors" data-path="products" href="../qu_n_l_s_n_ph_m_bibocare_admin/index.html"><div class="flex items-center gap-space-sm"><span class="material-symbols-outlined text-[20px]">medication_liquid</span><span class="font-body-md text-body-md">Sản phẩm</span></div></a><a class="flex items-center justify-between px-space-sm py-2 rounded-lg text-on-surface-variant hover:bg-surface-container-high hover:text-on-surface transition-colors" data-path="inventory" href="../qu_n_l_kho_h_ng_bi_n_ng_t_n_bibocare_admin/index.html"><div class="flex items-center gap-space-sm"><span class="material-symbols-outlined text-[20px]">inventory_2</span><span class="font-body-md text-body-md">Quản lý Kho</span></div><span class="px-2 py-0.5 rounded-full bg-error-container text-on-error-container font-label-sm text-label-sm">3</span></a><a aria-current="page" class="flex items-center justify-between px-space-sm py-2 rounded-lg transition-colors bg-primary-container text-on-primary-container font-title-md" data-path="orders" href="../qu_n_l_n_h_ng_bibocare_admin/index.html"><div class="flex items-center gap-space-sm"><span class="material-symbols-outlined text-[20px]">receipt_long</span><span class="font-body-md text-body-md">Đơn hàng</span></div><span class="px-2 py-0.5 rounded-full bg-primary-fixed text-on-primary-fixed-variant font-label-sm text-label-sm">12 mới</span></a><a class="flex items-center gap-space-sm px-space-sm py-2 rounded-lg text-on-surface-variant hover:bg-surface-container-high hover:text-on-surface transition-colors" href="../qu_n_l_nh_cung_c_p_bibocare_admin/index.html"><span class="material-symbols-outlined text-[20px]">local_shipping</span><span class="font-body-md text-body-md">Nhà cung cấp</span></a>
+<a class="flex items-center justify-between px-space-sm py-2 rounded-lg text-on-surface-variant hover:bg-surface-container-high hover:text-on-surface transition-colors" data-path="customers" href="../qu_n_l_kh_ch_h_ng_bibocare_admin/index.html"><div class="flex items-center gap-space-sm"><span class="material-symbols-outlined text-[20px]">group</span><span class="font-body-md text-body-md">Khách hàng</span></div></a></nav></div><div class="space-y-space-xs"><p class="px-space-sm font-label-sm text-label-sm text-on-surface-variant uppercase tracking-wider">Tư vấn &amp; CSKH</p><nav class="space-y-0.5" data-active-classes="bg-primary-container text-on-primary-container font-title-md"><a class="flex items-center justify-between px-space-sm py-2 rounded-lg text-on-surface-variant hover:bg-surface-container-high hover:text-on-surface transition-colors" data-path="reviews" href="../qu_n_l_nh_gi_s_n_ph_m_bibocare_admin/index.html"><div class="flex items-center gap-space-sm"><span class="material-symbols-outlined text-[20px]">rate_review</span><span class="font-body-md text-body-md">Đánh giá</span></div></a><a class="flex items-center justify-between px-space-sm py-2 rounded-lg text-on-surface-variant hover:bg-surface-container-high hover:text-on-surface transition-colors" data-path="pharmacist-support" href="../qu_n_l_y_u_c_u_h_tr_bibocare_admin/index.html"><div class="flex items-center gap-space-sm"><span class="material-symbols-outlined text-[20px]">support_agent</span><span class="font-body-md text-body-md">Tư vấn Dược sĩ &amp; CSKH</span></div></a></nav></div><div class="space-y-space-xs"><p class="px-space-sm font-label-sm text-label-sm text-on-surface-variant uppercase tracking-wider">Marketing &amp; Nội dung</p><nav class="space-y-0.5" data-active-classes="bg-primary-container text-on-primary-container font-title-md"><a class="flex items-center justify-between px-space-sm py-2 rounded-lg text-on-surface-variant hover:bg-surface-container-high hover:text-on-surface transition-colors" data-path="coupons" href="../qu_n_l_m_gi_m_gi_bibocare_admin/index.html"><div class="flex items-center gap-space-sm"><span class="material-symbols-outlined text-[20px]">confirmation_number</span><span class="font-body-md text-body-md">Khuyến mãi &amp; Voucher</span></div></a><a class="flex items-center justify-between px-space-sm py-2 rounded-lg text-on-surface-variant hover:bg-surface-container-high hover:text-on-surface transition-colors" data-path="blog-editorial" href="../qu_n_l_b_i_vi_t_c_m_nang_bibocare_admin/index.html"><div class="flex items-center gap-space-sm"><span class="material-symbols-outlined text-[20px]">article</span><span class="font-body-md text-body-md">Cẩm nang &amp; Tin tức</span></div></a></nav></div><div class="space-y-space-xs"><p class="px-space-sm font-label-sm text-label-sm text-on-surface-variant uppercase tracking-wider">Hệ thống</p><nav class="space-y-0.5" data-active-classes="bg-primary-container text-on-primary-container font-title-md"><a class="flex items-center justify-between px-space-sm py-2 rounded-lg text-on-surface-variant hover:bg-surface-container-high hover:text-on-surface transition-colors" data-path="analytics" href="../b_o_c_o_doanh_thu_b_n_h_ng_bibocare_admin/index.html"><div class="flex items-center gap-space-sm"><span class="material-symbols-outlined text-[20px]">monitoring</span><span class="font-body-md text-body-md">Báo cáo &amp; Thống kê</span></div></a><a class="flex items-center justify-between px-space-sm py-2 rounded-lg text-on-surface-variant hover:bg-surface-container-high hover:text-on-surface transition-colors" data-path="employees" href="../qu_n_l_t_i_kho_n_nh_n_vi_n_bibocare_admin/index.html"><div class="flex items-center gap-space-sm"><span class="material-symbols-outlined text-[20px]">badge</span><span class="font-body-md text-body-md">Quản lý nhân viên</span></div></a><a class="flex items-center justify-between px-space-sm py-2 rounded-lg text-on-surface-variant hover:bg-surface-container-high hover:text-on-surface transition-colors" data-path="audit-log" href="../nh_t_k_ho_t_ng_h_th_ng_bibocare_admin/index.html"><div class="flex items-center gap-space-sm"><span class="material-symbols-outlined text-[20px]">history</span><span class="font-body-md text-body-md">Nhật ký hệ thống</span></div></a><a class="flex items-center justify-between px-space-sm py-2 rounded-lg text-on-surface-variant hover:bg-surface-container-high hover:text-on-surface transition-colors" data-path="settings" href="../tr_ng_th_i_t_ng_t_c_ph_n_quy_n_bibocare_admin/index.html"><div class="flex items-center gap-space-sm"><span class="material-symbols-outlined text-[20px]">settings</span><span class="font-body-md text-body-md">Cài đặt</span></div></a></nav></div></div><div class="p-space-sm bg-surface-container-low"><div class="flex items-center justify-between px-space-sm py-2 rounded-lg bg-surface-container-lowest"><div class="flex items-center gap-2"><span class="w-2 h-2 rounded-full bg-secondary animate-pulse"></span><span class="font-caption text-caption text-on-surface">Hệ thống: Bình thường (v2.4.0)</span></div><button class="text-on-surface-variant hover:text-on-surface" type="button"><span class="material-symbols-outlined text-[18px]">help_outline</span></button></div></div></div></aside><div class="pl-[260px]"><header class="fixed top-0 left-[260px] right-0 h-16 bg-surface/90 backdrop-blur-xl shadow-[0_1px_8px_rgba(0,0,0,0.04)] z-40 px-space-lg flex items-center justify-end"><div class="flex items-center gap-space-sm"><a class="hidden xl:flex items-center gap-1.5 px-3 py-1.5 rounded-full bg-secondary-container text-on-secondary-container font-label-md text-label-md hover:bg-secondary-fixed transition-colors" href="../trang_ch_desktop_bibocare/index.html" title="Cổng Khách Hàng (Prototype riêng)"><span class="material-symbols-outlined text-[16px]">storefront</span><span>Xem Cửa Hàng ↗</span></a><button id="bibo-notif-btn" class="relative w-9 h-9 rounded-full flex items-center justify-center text-on-surface-variant hover:bg-surface-container-high hover:text-on-surface transition-colors cursor-pointer" type="button"><span class="material-symbols-outlined text-[22px]">notifications</span><span class="absolute top-1 right-1 w-4 h-4 rounded-full bg-primary text-on-primary font-caption text-caption flex items-center justify-center leading-none">5</span></button><button id="bibo-acct-btn" type="button" class="flex items-center gap-space-sm pl-space-sm py-1 pr-1.5 rounded-full hover:bg-surface-container-high transition-colors cursor-pointer"><div class="relative"><div class="w-8 h-8 rounded-full bg-primary flex items-center justify-center"><span class="material-symbols-outlined text-on-primary text-[18px]">person</span></div><span class="absolute bottom-0 right-0 w-2.5 h-2.5 rounded-full bg-secondary ring-2 ring-surface"></span></div><div class="hidden sm:flex flex-col text-left leading-tight"><span class="font-caption text-caption text-on-surface-variant leading-tight">Dược sĩ</span><span class="font-title-md text-title-md text-on-surface leading-tight">Trần Thu Hằng</span></div><span class="material-symbols-outlined text-on-surface-variant text-[18px]">expand_more</span></button></div></header><main class="w-full pt-16 bg-surface min-h-[1024px]" data-stitch-vh="min-h-[1024px]===min-h-screen"><div class="flex flex-col w-full">
+<div class="p-space-lg max-w-[1440px] mx-auto w-full space-y-space-md">
+<!-- Top Action Breadcrumb & Title Bar -->
+<div class="flex flex-col lg:flex-row lg:items-center lg:justify-between gap-space-md bg-surface-container-lowest p-space-lg rounded-xl shadow-sm">
+<div class="space-y-1">
+<div class="flex items-center gap-2 font-label-sm text-label-sm text-on-surface-variant">
+<span class="hover:text-primary cursor-pointer transition-colors">BiboCare Admin</span>
+<span class="material-symbols-outlined text-[14px]">chevron_right</span>
+<span class="hover:text-primary cursor-pointer transition-colors">Chuẩn Quản Trị Hệ Thống</span>
+<span class="material-symbols-outlined text-[14px]">chevron_right</span>
+<span class="text-primary font-semibold">Tiêu Chuẩn Bảng Dữ Liệu &amp; Vận Hành</span>
+</div>
+<h1 class="font-headline-lg text-headline-lg text-on-surface tracking-tight flex items-center gap-space-sm">
+<span>Trung Tâm Điều Phối Đơn Hàng &amp; Tiêu Chuẩn Bảng Dữ Liệu</span>
+<span class="inline-flex items-center px-2.5 py-0.5 rounded-full bg-secondary-container text-on-secondary-container font-label-sm text-label-sm font-semibold">
+            V2.4 Standard
+          </span>
+</h1>
+<p class="font-body-md text-body-md text-on-surface-variant max-w-3xl">
+          Mô hình bảng dữ liệu tiêu chuẩn dùng chung cho phân hệ Dược Phẩm, Quản Trị Kho, Đơn Hàng &amp; Khách Hàng. Hỗ trợ sắp xếp đa tiêu chí, lọc sâu luồng y tế, thao tác khối và quản trị trạng thái biên.
+        </p>
+</div>
+<div class="flex flex-wrap items-center gap-space-sm self-start lg:self-center">
+<button class="inline-flex items-center gap-2 px-3.5 py-2.5 rounded-lg bg-surface-container-high text-on-surface font-label-md text-label-md hover:bg-surface-container-highest transition-all shadow-sm" type="button">
+<span class="material-symbols-outlined text-[18px]">view_column</span>
+<span>Tùy biến cột (11/14)</span>
+</button>
+<button class="inline-flex items-center gap-2 px-3.5 py-2.5 rounded-lg bg-surface-container-high text-on-surface font-label-md text-label-md hover:bg-surface-container-highest transition-all shadow-sm" type="button">
+<span class="material-symbols-outlined text-[18px]">file_download</span>
+<span>Xuất Excel / In vận đơn</span>
+</button>
+<button class="inline-flex items-center gap-2 px-4 py-2.5 rounded-lg bg-primary text-on-primary font-title-md text-title-md hover:bg-primary-container shadow-sm transition-all transform active:scale-95" type="button">
+<span class="material-symbols-outlined text-[18px]">add_circle</span>
+<span>+ Tạo đơn hàng thủ công</span>
+</button>
+</div>
+</div>
+<!-- Filter & Operational Search Shell -->
+<div class="bg-surface-container-lowest rounded-xl shadow-sm p-space-md space-y-space-md">
+<!-- Top Row: Search + Status Tabs -->
+<div class="flex flex-col xl:flex-row xl:items-center justify-between gap-space-md">
+<!-- Search Input -->
+<div class="relative flex-1 max-w-xl">
+<span class="material-symbols-outlined absolute left-3.5 top-1/2 -translate-y-1/2 text-on-surface-variant text-[20px]">search</span>
+<input class="w-full h-11 pl-11 pr-24 rounded-lg bg-surface-container-low text-on-surface font-body-sm text-body-sm placeholder:text-on-surface-variant focus:outline-none focus:bg-surface-container-lowest focus:ring-2 focus:ring-secondary/40 transition-all" placeholder="Tìm theo mã đơn (#BBC...), tên khách, SĐT, mã vận đơn Shipper..." type="text" value="#BBC-20250518">
+<button class="absolute right-2.5 top-1/2 -translate-y-1/2 px-2 py-1 rounded bg-surface-container-highest text-on-surface font-caption text-caption hover:bg-surface-variant" type="button">
+            Tìm kiếm
+          </button>
+</div>
+<!-- Quick Status Tabs -->
+<div class="flex items-center gap-1 overflow-x-auto pb-1 xl:pb-0 scrollbar-none">
+<button class="px-3 py-1.5 rounded-lg bg-primary text-on-primary font-label-md text-label-md whitespace-nowrap shadow-sm" type="button">
+            Tất cả <span class="ml-1 opacity-90 text-[11px]">(342)</span>
+</button>
+<button class="px-3 py-1.5 rounded-lg text-on-surface-variant hover:bg-surface-container-high hover:text-on-surface font-label-md text-label-md whitespace-nowrap transition-colors" type="button">
+            Chờ xác nhận <span class="ml-1 px-1.5 py-0.2 rounded-full bg-error-container text-on-error-container font-caption text-caption">12</span>
+</button>
+<button class="px-3 py-1.5 rounded-lg text-on-surface-variant hover:bg-surface-container-high hover:text-on-surface font-label-md text-label-md whitespace-nowrap transition-colors" type="button">
+            Đang đóng gói y tế <span class="ml-1 px-1.5 py-0.2 rounded-full bg-secondary-container text-on-secondary-container font-caption text-caption">38</span>
+</button>
+<button class="px-3 py-1.5 rounded-lg text-on-surface-variant hover:bg-surface-container-high hover:text-on-surface font-label-md text-label-md whitespace-nowrap transition-colors" type="button">
+            Đang giao 2H <span class="ml-1 px-1.5 py-0.2 rounded-full bg-primary-fixed text-on-primary-fixed-variant font-caption text-caption">54</span>
+</button>
+<button class="px-3 py-1.5 rounded-lg text-on-surface-variant hover:bg-surface-container-high hover:text-on-surface font-label-md text-label-md whitespace-nowrap transition-colors" type="button">
+            Giao thành công <span class="ml-1 text-[11px] opacity-75">(226)</span>
+</button>
+<button class="px-3 py-1.5 rounded-lg text-on-surface-variant hover:bg-surface-container-high hover:text-on-surface font-label-md text-label-md whitespace-nowrap transition-colors" type="button">
+            Đã hủy <span class="ml-1 text-[11px] opacity-75">(12)</span>
+</button>
+</div>
+</div>
+<!-- Second Row: Multi-criteria Dropdowns -->
+<div class="grid grid-cols-2 md:grid-cols-3 lg:grid-cols-5 gap-space-sm pt-2">
+<!-- Filter 1: Kênh giao -->
+<div class="flex flex-col gap-1">
+<label class="font-caption text-caption text-on-surface-variant font-medium">Kênh giao vận</label>
+<div class="relative">
+<select class="w-full h-9 pl-3 pr-8 rounded-lg bg-surface-container text-on-surface font-body-sm text-body-sm appearance-none focus:outline-none focus:bg-surface-container-lowest focus:ring-1 focus:ring-secondary">
+<option>Hỏa tốc 2H BiboCare</option>
+<option>Viettel Post y tế</option>
+<option>Giao thường tiêu chuẩn</option>
+<option>Tất cả kênh giao</option>
+</select>
+<span class="material-symbols-outlined absolute right-2 top-1/2 -translate-y-1/2 text-[16px] text-on-surface-variant pointer-events-none">expand_more</span>
+</div>
+</div>
+<!-- Filter 2: Thanh toán -->
+<div class="flex flex-col gap-1">
+<label class="font-caption text-caption text-on-surface-variant font-medium">Phương thức TT</label>
+<div class="relative">
+<select class="w-full h-9 pl-3 pr-8 rounded-lg bg-surface-container text-on-surface font-body-sm text-body-sm appearance-none focus:outline-none focus:bg-surface-container-lowest focus:ring-1 focus:ring-secondary">
+<option>Tất cả phương thức</option>
+<option>COD (Tiền mặt)</option>
+<option>VietQR MoMo/Bank</option>
+<option>Cổng VNPAY QR</option>
+<option>Thẻ Visa/Mastercard</option>
+</select>
+<span class="material-symbols-outlined absolute right-2 top-1/2 -translate-y-1/2 text-[16px] text-on-surface-variant pointer-events-none">expand_more</span>
+</div>
+</div>
+<!-- Filter 3: Kho xuất hàng -->
+<div class="flex flex-col gap-1">
+<label class="font-caption text-caption text-on-surface-variant font-medium">Kho dược &amp; Điều phối</label>
+<div class="relative">
+<select class="w-full h-9 pl-3 pr-8 rounded-lg bg-surface-container text-on-surface font-body-sm text-body-sm appearance-none focus:outline-none focus:bg-surface-container-lowest focus:ring-1 focus:ring-secondary">
+<option selected>Kho Tân Bình - TP.HCM</option>
+<option>Kho Q7 Phú Mỹ Hưng</option>
+<option>Kho Đống Đa - Hà Nội</option>
+<option>Kho Cầu Giấy - Hà Nội</option>
+</select>
+<span class="material-symbols-outlined absolute right-2 top-1/2 -translate-y-1/2 text-[16px] text-on-surface-variant pointer-events-none">expand_more</span>
+</div>
+</div>
+<!-- Filter 4: Khoảng thời gian -->
+<div class="flex flex-col gap-1">
+<label class="font-caption text-caption text-on-surface-variant font-medium">Khung thời gian</label>
+<div class="relative">
+<button class="w-full h-9 px-3 rounded-lg bg-surface-container text-left flex items-center justify-between text-on-surface font-body-sm text-body-sm" type="button">
+<span class="truncate">Hôm nay: 18/05/2025</span>
+<span class="material-symbols-outlined text-[16px] text-on-surface-variant">calendar_today</span>
+</button>
+</div>
+</div>
+<!-- Filter 5: Khoảng giá trị -->
+<div class="flex flex-col gap-1 col-span-2 md:col-span-1">
+<label class="font-caption text-caption text-on-surface-variant font-medium">Giá trị đơn hàng</label>
+<div class="relative">
+<select class="w-full h-9 pl-3 pr-8 rounded-lg bg-surface-container text-on-surface font-body-sm text-body-sm appearance-none focus:outline-none focus:bg-surface-container-lowest focus:ring-1 focus:ring-secondary">
+<option>100.000₫ – 5.000.000₫</option>
+<option>Dưới 500.000₫</option>
+<option>500.000₫ – 2.000.000₫</option>
+<option>Trên 5.000.000₫ (Đơn VIP)</option>
+</select>
+<span class="material-symbols-outlined absolute right-2 top-1/2 -translate-y-1/2 text-[16px] text-on-surface-variant pointer-events-none">expand_more</span>
+</div>
+</div>
+</div>
+<!-- Active Filter Badges Bar -->
+<div class="flex flex-wrap items-center justify-between gap-space-sm pt-2 bg-surface-container-low p-2.5 rounded-lg">
+<div class="flex flex-wrap items-center gap-2">
+<span class="font-label-sm text-label-sm text-on-surface-variant font-medium">Bộ lọc đang áp dụng:</span>
+<span class="inline-flex items-center gap-1.5 px-2.5 py-1 rounded-full bg-surface-container-lowest text-primary text-label-sm font-label-sm shadow-sm">
+<span>Kênh: <strong>Hỏa tốc 2H BiboCare</strong></span>
+<button class="hover:text-tertiary transition-colors" type="button"><span class="material-symbols-outlined text-[14px]">close</span></button>
+</span>
+<span class="inline-flex items-center gap-1.5 px-2.5 py-1 rounded-full bg-surface-container-lowest text-secondary text-label-sm font-label-sm shadow-sm">
+<span>Kho xuất: <strong>Tân Bình - TP.HCM</strong></span>
+<button class="hover:text-tertiary transition-colors" type="button"><span class="material-symbols-outlined text-[14px]">close</span></button>
+</span>
+<span class="inline-flex items-center gap-1.5 px-2.5 py-1 rounded-full bg-surface-container-lowest text-on-surface text-label-sm font-label-sm shadow-sm">
+<span>Ngày: <strong>18/05/2025</strong></span>
+<button class="hover:text-tertiary transition-colors" type="button"><span class="material-symbols-outlined text-[14px]">close</span></button>
+</span>
+</div>
+<button class="text-tertiary hover:underline font-label-sm text-label-sm flex items-center gap-1" type="button">
+<span class="material-symbols-outlined text-[15px]">filter_alt_off</span>
+<span>Xóa tất cả bộ lọc</span>
+</button>
+</div>
+</div>
+<!-- Bulk Action Toolbar (Active State: 3 selected rows) -->
+<div class="flex flex-col md:flex-row md:items-center justify-between gap-space-sm bg-secondary-container text-on-secondary-container px-space-md py-3 rounded-xl shadow-sm animate-pulse-none">
+<div class="flex items-center gap-3">
+<div class="w-8 h-8 rounded-lg bg-secondary text-on-secondary flex items-center justify-center font-title-md text-title-md font-bold">
+          3
+        </div>
+<div>
+<span class="font-title-md text-title-md font-bold">Đã chọn 3 đơn hàng</span>
+<span class="text-on-secondary-container/80 font-body-sm text-body-sm hidden sm:inline ml-2">• Tổng tiền khối: 4.175.000₫</span>
+</div>
+</div>
+<div class="flex flex-wrap items-center gap-2">
+<button class="inline-flex items-center gap-1.5 px-3 py-1.5 rounded-lg bg-surface-container-lowest text-secondary font-label-md text-label-md hover:bg-surface shadow-sm transition-colors" type="button">
+<span class="material-symbols-outlined text-[16px]">print</span>
+<span>In 3 phiếu giao hàng</span>
+</button>
+<button class="inline-flex items-center gap-1.5 px-3 py-1.5 rounded-lg bg-secondary text-on-secondary font-label-md text-label-md hover:bg-secondary/90 shadow-sm transition-colors" type="button">
+<span class="material-symbols-outlined text-[16px]">verified</span>
+<span>Duyệt đóng gói y tế hàng loạt</span>
+</button>
+<button class="inline-flex items-center gap-1.5 px-3 py-1.5 rounded-lg bg-surface-container-lowest text-on-surface font-label-md text-label-md hover:bg-surface shadow-sm transition-colors" type="button">
+<span class="material-symbols-outlined text-[16px]">two_wheeler</span>
+<span>Gán shipper BiboCare</span>
+</button>
+<button class="inline-flex items-center gap-1.5 px-3 py-1.5 rounded-lg bg-surface-container-lowest text-on-surface font-label-md text-label-md hover:bg-surface shadow-sm transition-colors" type="button">
+<span class="material-symbols-outlined text-[16px]">analytics</span>
+<span>Xuất dữ liệu đối soát</span>
+</button>
+<button class="p-1.5 rounded-lg text-on-secondary-container hover:bg-secondary-fixed transition-colors" title="Hủy chọn tất cả" type="button">
+<span class="material-symbols-outlined text-[20px]">close</span>
+</button>
+</div>
+</div>
+<!-- Enterprise Main Data Table Shell -->
+<div class="bg-surface-container-lowest rounded-xl shadow-sm overflow-hidden">
+<div class="overflow-x-auto w-full">
+<table class="w-full text-left border-collapse">
+<thead>
+<tr class="bg-surface-container-low text-on-surface font-label-md text-label-md uppercase tracking-wider select-none">
+<th class="py-3.5 pl-space-md pr-2 w-10 text-center" scope="col">
+<input checked class="w-4 h-4 rounded text-primary focus:ring-primary accent-primary cursor-pointer" type="checkbox">
+</th>
+<th class="py-3.5 px-3 whitespace-nowrap" scope="col">
+<div class="inline-flex items-center gap-1 cursor-pointer hover:text-primary">
+<span>Mã Đơn Hàng</span>
+<span class="material-symbols-outlined text-[16px]">unfold_more</span>
+</div>
+</th>
+<th class="py-3.5 px-3 whitespace-nowrap" scope="col">Khách Hàng &amp; Hạng VIP</th>
+<th class="py-3.5 px-3 whitespace-nowrap" scope="col">
+<div class="inline-flex items-center gap-1 cursor-pointer hover:text-primary">
+<span>Thời Gian</span>
+<span class="material-symbols-outlined text-[16px]">arrow_downward</span>
+</div>
+</th>
+<th class="py-3.5 px-3 whitespace-nowrap" scope="col">Sản Phẩm &amp; Mã SP</th>
+<th class="py-3.5 px-3 whitespace-nowrap" scope="col">Vận Chuyển &amp; Tài Xế</th>
+<th class="py-3.5 px-3 whitespace-nowrap text-right" scope="col">
+<div class="inline-flex items-center justify-end gap-1 cursor-pointer hover:text-primary">
+<span>Tổng Tiền</span>
+<span class="material-symbols-outlined text-[16px]">unfold_more</span>
+</div>
+</th>
+<th class="py-3.5 px-3 whitespace-nowrap" scope="col">Thanh Toán</th>
+<th class="py-3.5 px-3 whitespace-nowrap" scope="col">Trạng Thái Vận Hành</th>
+<th class="py-3.5 px-3 whitespace-nowrap" scope="col">Dược Sĩ Kiểm Duyệt</th>
+<th class="py-3.5 pr-space-md pl-3 text-right whitespace-nowrap" scope="col">Thao Tác</th>
+</tr>
+</thead>
+<tbody class="font-body-sm text-body-sm text-on-surface">
+<!-- ROW 1 (Selected) -->
+<tr class="bg-primary-fixed/20 hover:bg-primary-fixed/30 transition-colors">
+<td class="py-3.5 pl-space-md pr-2 text-center">
+<input checked class="w-4 h-4 rounded text-primary focus:ring-primary accent-primary cursor-pointer" type="checkbox">
+</td>
+<td class="py-3.5 px-3">
+<div class="flex flex-col">
+<a class="font-title-md text-title-md text-primary font-bold hover:underline" href="../chi_ti_t_n_h_ng_c_p_nh_t_tr_ng_th_i_bibocare_admin/index.html">#BBC-20250518-8924</a>
+<span class="font-caption text-caption text-on-surface-variant">Kênh App BiboCare Mobile</span>
+</div>
+</td>
+<td class="py-3.5 px-3">
+<div class="flex flex-col">
+<div class="flex items-center gap-1.5">
+<span class="font-semibold text-on-surface">Mẹ Nguyễn Bích Ngọc</span>
+<span class="px-1.5 py-0.2 rounded bg-amber-100 text-amber-800 font-caption text-caption font-semibold">VÀNG</span>
+</div>
+<span class="font-caption text-caption text-on-surface-variant font-mono">0912 345 678 • Q.3 TP.HCM</span>
+</div>
+</td>
+<td class="py-3.5 px-3">
+<div class="flex flex-col">
+<span class="font-medium">14:35:10</span>
+<span class="font-caption text-caption text-on-surface-variant">18/05/2025</span>
+</div>
+</td>
+<td class="py-3.5 px-3">
+<div class="flex items-center gap-2">
+<div class="w-9 h-9 rounded-lg bg-surface-container overflow-hidden flex-shrink-0 shadow-sm">
+<img class="w-full h-full object-cover" data-alt="Close up product shot of Meiji Infant Formula 800g gold can in pharmaceutical studio lighting on clean white pedestal" src="../assets/img_46_1251cc6f02.png">
+</div>
+<div class="flex flex-col max-w-[160px]">
+<span class="truncate font-medium text-on-surface" title="Sữa Meiji Hohoemi 800g + Bình Hegen 240ml">2 SP: Sữa Meiji 800g, Bình Hegen...</span>
+<span class="font-caption text-caption text-on-surface-variant">Mã SP: MJ-800-JPN + HG-240</span>
+</div>
+</div>
+</td>
+<td class="py-3.5 px-3">
+<div class="flex flex-col">
+<div class="flex items-center gap-1 text-secondary font-semibold">
+<span class="material-symbols-outlined text-[15px]">electric_moped</span>
+<span>Hỏa tốc 2H</span>
+</div>
+<span class="font-caption text-caption text-on-surface-variant">TX: Nguyễn Văn Tuấn (BBC-04)</span>
+</div>
+</td>
+<td class="py-3.5 px-3 text-right">
+<div class="flex flex-col items-end">
+<span class="font-price-md text-price-md text-primary font-bold">1.385.000₫</span>
+<span class="font-caption text-caption text-on-surface-variant line-through">1.450.000₫</span>
+</div>
+</td>
+<td class="py-3.5 px-3">
+<div class="flex flex-col">
+<span class="inline-flex items-center gap-1 font-caption text-caption px-2 py-0.5 rounded-full bg-surface-container text-on-surface font-semibold w-fit">
+<span class="w-1.5 h-1.5 rounded-full bg-amber-500"></span>
+                    COD (Chưa thu)
+                  </span>
+<span class="font-caption text-caption text-on-surface-variant mt-0.5">Tiền mặt khi nhận</span>
+</div>
+</td>
+<td class="py-3.5 px-3">
+<span class="inline-flex items-center gap-1.5 px-2.5 py-1 rounded-full bg-secondary-container text-on-secondary-container font-label-sm text-label-sm font-semibold">
+<span class="w-2 h-2 rounded-full bg-secondary animate-ping"></span>
+                  Đang giao hỏa tốc
+                </span>
+</td>
+<td class="py-3.5 px-3">
+<div class="flex items-center gap-1.5 text-secondary">
+<span class="material-symbols-outlined text-[16px]">verified_user</span>
+<div class="flex flex-col">
+<span class="font-caption text-caption font-semibold leading-tight">DS. Thu Hằng</span>
+<span class="text-[10px] text-on-surface-variant">Đã duyệt date &gt;12T</span>
+</div>
+</div>
+</td>
+<td class="py-3.5 pr-space-md pl-3 text-right">
+<div class="flex items-center justify-end gap-1">
+<button class="px-2 py-1 rounded bg-surface-container-high text-on-surface font-label-sm text-label-sm hover:bg-surface-container-highest transition-colors" type="button">Xem</button>
+<button class="w-7 h-7 rounded hover:bg-surface-container-high flex items-center justify-center text-on-surface-variant" type="button">
+<span class="material-symbols-outlined text-[18px]">more_vert</span>
+</button>
+</div>
+</td>
+</tr>
+<!-- ROW 2 (Selected) -->
+<tr class="bg-primary-fixed/20 hover:bg-primary-fixed/30 transition-colors">
+<td class="py-3.5 pl-space-md pr-2 text-center">
+<input checked class="w-4 h-4 rounded text-primary focus:ring-primary accent-primary cursor-pointer" type="checkbox">
+</td>
+<td class="py-3.5 px-3">
+<div class="flex flex-col">
+<a class="font-title-md text-title-md text-primary font-bold hover:underline" href="../chi_ti_t_n_h_ng_c_p_nh_t_tr_ng_th_i_bibocare_admin/index.html">#BBC-20250518-8923</a>
+<span class="font-caption text-caption text-on-surface-variant">Kênh Website BiboCare.vn</span>
+</div>
+</td>
+<td class="py-3.5 px-3">
+<div class="flex flex-col">
+<div class="flex items-center gap-1.5">
+<span class="font-semibold text-on-surface">Mẹ Lê Thu Trang</span>
+<span class="px-1.5 py-0.2 rounded bg-slate-200 text-slate-800 font-caption text-caption font-semibold">BẠC</span>
+</div>
+<span class="font-caption text-caption text-on-surface-variant font-mono">0988 123 456 • Q.10 TP.HCM</span>
+</div>
+</td>
+<td class="py-3.5 px-3">
+<div class="flex flex-col">
+<span class="font-medium">14:10:05</span>
+<span class="font-caption text-caption text-on-surface-variant">18/05/2025</span>
+</div>
+</td>
+<td class="py-3.5 px-3">
+<div class="flex items-center gap-2">
+<div class="w-9 h-9 rounded-lg bg-surface-container overflow-hidden flex-shrink-0 shadow-sm">
+<img class="w-full h-full object-cover" data-alt="High resolution packaging of organic baby wet wipes hypoallergenic pack of 3 lying on soft linen surface pastel warm background" src="../assets/img_11_1edd97fab2.png">
+</div>
+<div class="flex flex-col max-w-[160px]">
+<span class="truncate font-medium text-on-surface" title="Khăn ướt hữu cơ Bambo 3 gói kháng khuẩn">1 SP: Khăn ướt Bambo 3 gói</span>
+<span class="font-caption text-caption text-on-surface-variant">Mã SP: BB-WIPE-ORGANIC</span>
+</div>
+</div>
+</td>
+<td class="py-3.5 px-3">
+<div class="flex flex-col">
+<span class="font-medium text-on-surface">Viettel Post Y Tế</span>
+<span class="font-caption text-caption text-on-surface-variant font-mono">VTP-8923144VN</span>
+</div>
+</td>
+<td class="py-3.5 px-3 text-right">
+<div class="flex flex-col items-end">
+<span class="font-price-md text-price-md text-on-surface font-bold">640.000₫</span>
+<span class="font-caption text-caption text-secondary font-medium">Freeship y tế</span>
+</div>
+</td>
+<td class="py-3.5 px-3">
+<div class="flex flex-col">
+<span class="inline-flex items-center gap-1 font-caption text-caption px-2 py-0.5 rounded-full bg-secondary-container text-on-secondary-container font-semibold w-fit">
+<span class="material-symbols-outlined text-[13px]">check_circle</span>
+                    Đã thanh toán
+                  </span>
+<span class="font-caption text-caption text-on-surface-variant mt-0.5">VietQR Napas247</span>
+</div>
+</td>
+<td class="py-3.5 px-3">
+<span class="inline-flex items-center gap-1.5 px-2.5 py-1 rounded-full bg-surface-container-highest text-on-surface font-label-sm text-label-sm font-semibold">
+<span class="w-2 h-2 rounded-full bg-primary"></span>
+                  Đang đóng gói y tế
+                </span>
+</td>
+<td class="py-3.5 px-3">
+<div class="flex items-center gap-1.5 text-secondary">
+<span class="material-symbols-outlined text-[16px]">verified_user</span>
+<div class="flex flex-col">
+<span class="font-caption text-caption font-semibold leading-tight">DS. Hoàng Yến</span>
+<span class="text-[10px] text-on-surface-variant">Đã kiểm seal an toàn</span>
+</div>
+</div>
+</td>
+<td class="py-3.5 pr-space-md pl-3 text-right">
+<div class="flex items-center justify-end gap-1">
+<button class="px-2 py-1 rounded bg-surface-container-high text-on-surface font-label-sm text-label-sm hover:bg-surface-container-highest transition-colors" type="button">Xem</button>
+<button class="w-7 h-7 rounded hover:bg-surface-container-high flex items-center justify-center text-on-surface-variant" type="button">
+<span class="material-symbols-outlined text-[18px]">more_vert</span>
+</button>
+</div>
+</td>
+</tr>
+<!-- ROW 3 (Selected & Urgent Warning) -->
+<tr class="bg-primary-fixed/20 hover:bg-primary-fixed/30 transition-colors">
+<td class="py-3.5 pl-space-md pr-2 text-center">
+<input checked class="w-4 h-4 rounded text-primary focus:ring-primary accent-primary cursor-pointer" type="checkbox">
+</td>
+<td class="py-3.5 px-3">
+<div class="flex flex-col">
+<a class="font-title-md text-title-md text-primary font-bold hover:underline" href="../chi_ti_t_n_h_ng_c_p_nh_t_tr_ng_th_i_bibocare_admin/index.html">#BBC-20250518-8922</a>
+<span class="font-caption text-caption text-tertiary font-semibold flex items-center gap-0.5">
+<span class="material-symbols-outlined text-[12px]">schedule</span> &gt;30 phút chưa duyệt
+                  </span>
+</div>
+</td>
+<td class="py-3.5 px-3">
+<div class="flex flex-col">
+<div class="flex items-center gap-1.5">
+<span class="font-semibold text-on-surface">Mẹ Hoàng Minh Anh</span>
+<span class="px-1.5 py-0.2 rounded bg-surface-container-highest text-on-surface-variant font-caption text-caption">MỚI</span>
+</div>
+<span class="font-caption text-caption text-on-surface-variant font-mono">0903 789 012 • Bình Thạnh</span>
+</div>
+</td>
+<td class="py-3.5 px-3">
+<div class="flex flex-col">
+<span class="font-medium text-tertiary">13:45:22</span>
+<span class="font-caption text-caption text-on-surface-variant">18/05/2025</span>
+</div>
+</td>
+<td class="py-3.5 px-3">
+<div class="flex items-center gap-2">
+<div class="w-9 h-9 rounded-lg bg-surface-container overflow-hidden flex-shrink-0 shadow-sm">
+<img class="w-full h-full object-cover" data-alt="Pediatric Vitamin D3 K2 BioAmicus bottle packaging in clinical studio light on pure neutral light gray stage" src="../assets/img_47_52c6a78640.png">
+</div>
+<div class="flex flex-col max-w-[160px]">
+<span class="truncate font-medium text-on-surface" title="Vitamin D3 K2 BioAmicus Canada tinh khiết">1 SP: Vitamin D3 K2 BioAmicus</span>
+<span class="font-caption text-caption text-on-surface-variant">Mã SP: BIO-D3K2-CAN</span>
+</div>
+</div>
+</td>
+<td class="py-3.5 px-3">
+<div class="flex flex-col">
+<div class="flex items-center gap-1 text-secondary font-semibold">
+<span class="material-symbols-outlined text-[15px]">electric_moped</span>
+<span>Hỏa tốc 2H</span>
+</div>
+<span class="font-caption text-caption text-error font-medium">Chưa gán tài xế</span>
+</div>
+</td>
+<td class="py-3.5 px-3 text-right">
+<div class="flex flex-col items-end">
+<span class="font-price-md text-price-md text-on-surface font-bold">2.150.000₫</span>
+<span class="font-caption text-caption text-secondary">Đã cấn trừ Voucher</span>
+</div>
+</td>
+<td class="py-3.5 px-3">
+<div class="flex flex-col">
+<span class="inline-flex items-center gap-1 font-caption text-caption px-2 py-0.5 rounded-full bg-secondary-container text-on-secondary-container font-semibold w-fit">
+<span class="material-symbols-outlined text-[13px]">check_circle</span>
+                    Đã thanh toán
+                  </span>
+<span class="font-caption text-caption text-on-surface-variant mt-0.5">VNPAY Cổng QR</span>
+</div>
+</td>
+<td class="py-3.5 px-3">
+<span class="inline-flex items-center gap-1.5 px-2.5 py-1 rounded-full bg-error-container text-on-error-container font-label-sm text-label-sm font-semibold">
+<span class="w-2 h-2 rounded-full bg-error animate-ping"></span>
+                  Chờ xác nhận
+                </span>
+</td>
+<td class="py-3.5 px-3">
+<div class="flex items-center gap-1.5 text-error">
+<span class="material-symbols-outlined text-[16px]">pending_actions</span>
+<span class="font-caption text-caption font-semibold">Chờ DS kiểm date</span>
+</div>
+</td>
+<td class="py-3.5 pr-space-md pl-3 text-right">
+<div class="flex items-center justify-end gap-1">
+<button class="px-2.5 py-1 rounded bg-primary text-on-primary font-label-sm text-label-sm hover:bg-primary-container shadow-sm transition-colors" type="button">Duyệt ngay</button>
+<button class="w-7 h-7 rounded hover:bg-surface-container-high flex items-center justify-center text-on-surface-variant" type="button">
+<span class="material-symbols-outlined text-[18px]">more_vert</span>
+</button>
+</div>
+</td>
+</tr>
+<!-- ROW 4 (Unchecked) -->
+<tr class="hover:bg-surface-container-high/40 transition-colors">
+<td class="py-3.5 pl-space-md pr-2 text-center">
+<input class="w-4 h-4 rounded text-primary focus:ring-primary accent-primary cursor-pointer" type="checkbox">
+</td>
+<td class="py-3.5 px-3">
+<div class="flex flex-col">
+<a class="font-title-md text-title-md text-on-surface font-bold hover:text-primary transition-colors" href="../chi_ti_t_n_h_ng_c_p_nh_t_tr_ng_th_i_bibocare_admin/index.html">#BBC-20250518-8921</a>
+<span class="font-caption text-caption text-on-surface-variant">Kênh Tổng đài Dược Sĩ</span>
+</div>
+</td>
+<td class="py-3.5 px-3">
+<div class="flex flex-col">
+<div class="flex items-center gap-1.5">
+<span class="font-semibold text-on-surface">Bố Trần Đình Khoa</span>
+<span class="px-1.5 py-0.2 rounded bg-amber-100 text-amber-800 font-caption text-caption font-semibold">VÀNG</span>
+</div>
+<span class="font-caption text-caption text-on-surface-variant font-mono">0977 456 789 • Q.1 TP.HCM</span>
+</div>
+</td>
+<td class="py-3.5 px-3">
+<div class="flex flex-col">
+<span class="font-medium">13:15:00</span>
+<span class="font-caption text-caption text-on-surface-variant">18/05/2025</span>
+</div>
+</td>
+<td class="py-3.5 px-3">
+<div class="flex items-center gap-2">
+<div class="w-9 h-9 rounded-lg bg-surface-container overflow-hidden flex-shrink-0 shadow-sm">
+<img class="w-full h-full object-cover" data-alt="Medela Freestyle Flex hospital grade breast pump device with clean accessories on sterile pediatric consultation desk" src="../assets/img_16_413894e96e.png">
+</div>
+<div class="flex flex-col max-w-[160px]">
+<span class="truncate font-medium text-on-surface" title="Máy hút sữa Medela Freestyle Flex Thụy Sĩ">1 SP: Máy hút sữa Medela</span>
+<span class="font-caption text-caption text-on-surface-variant">Mã SP: MDL-FSTYLE-CH</span>
+</div>
+</div>
+</td>
+<td class="py-3.5 px-3">
+<div class="flex flex-col">
+<span class="font-medium text-on-surface">Giao tiêu chuẩn Viettel</span>
+<span class="font-caption text-caption text-on-surface-variant">VTP-0091823VN</span>
+</div>
+</td>
+<td class="py-3.5 px-3 text-right">
+<div class="flex flex-col items-end">
+<span class="font-price-md text-price-md text-on-surface font-bold">4.850.000₫</span>
+<span class="font-caption text-caption text-on-surface-variant">Đã kích hoạt BH 2 năm</span>
+</div>
+</td>
+<td class="py-3.5 px-3">
+<div class="flex flex-col">
+<span class="inline-flex items-center gap-1 font-caption text-caption px-2 py-0.5 rounded-full bg-surface-container text-on-surface font-semibold w-fit">
+<span class="w-1.5 h-1.5 rounded-full bg-amber-500"></span>
+                    COD (Chưa thu)
+                  </span>
+<span class="font-caption text-caption text-on-surface-variant mt-0.5">Tiền mặt khi nhận</span>
+</div>
+</td>
+<td class="py-3.5 px-3">
+<span class="inline-flex items-center gap-1.5 px-2.5 py-1 rounded-full bg-secondary-container text-on-secondary-container font-label-sm text-label-sm font-semibold">
+<span class="material-symbols-outlined text-[14px]">check</span>
+                  Đã xác nhận đơn
+                </span>
+</td>
+<td class="py-3.5 px-3">
+<div class="flex items-center gap-1.5 text-secondary">
+<span class="material-symbols-outlined text-[16px]">verified</span>
+<div class="flex flex-col">
+<span class="font-caption text-caption font-semibold leading-tight">DS. Thu Hằng</span>
+<span class="text-[10px] text-on-surface-variant">Đã check Serial Medela</span>
+</div>
+</div>
+</td>
+<td class="py-3.5 pr-space-md pl-3 text-right">
+<div class="flex items-center justify-end gap-1">
+<button class="px-2 py-1 rounded bg-surface-container-high text-on-surface font-label-sm text-label-sm hover:bg-surface-container-highest transition-colors" type="button">Xem</button>
+<button class="w-7 h-7 rounded hover:bg-surface-container-high flex items-center justify-center text-on-surface-variant" type="button">
+<span class="material-symbols-outlined text-[18px]">more_vert</span>
+</button>
+</div>
+</td>
+</tr>
+<!-- ROW 5 (Unchecked) -->
+<tr class="hover:bg-surface-container-high/40 transition-colors">
+<td class="py-3.5 pl-space-md pr-2 text-center">
+<input class="w-4 h-4 rounded text-primary focus:ring-primary accent-primary cursor-pointer" type="checkbox">
+</td>
+<td class="py-3.5 px-3">
+<div class="flex flex-col">
+<a class="font-title-md text-title-md text-on-surface font-bold hover:text-primary transition-colors" href="../chi_ti_t_n_h_ng_c_p_nh_t_tr_ng_th_i_bibocare_admin/index.html">#BBC-20250518-8920</a>
+<span class="font-caption text-caption text-on-surface-variant">Kênh Zalo Mini App</span>
+</div>
+</td>
+<td class="py-3.5 px-3">
+<div class="flex flex-col">
+<div class="flex items-center gap-1.5">
+<span class="font-semibold text-on-surface">Mẹ Đặng Thùy Dương</span>
+<span class="px-1.5 py-0.2 rounded bg-surface-container-highest text-on-surface-variant font-caption text-caption">VIP KIM CƯƠNG</span>
+</div>
+<span class="font-caption text-caption text-on-surface-variant font-mono">0918 999 888 • TP. Thủ Đức</span>
+</div>
+</td>
+<td class="py-3.5 px-3">
+<div class="flex flex-col">
+<span class="font-medium">12:50:18</span>
+<span class="font-caption text-caption text-on-surface-variant">18/05/2025</span>
+</div>
+</td>
+<td class="py-3.5 px-3">
+<div class="flex items-center gap-2">
+<div class="w-9 h-9 rounded-lg bg-surface-container overflow-hidden flex-shrink-0 shadow-sm">
+<img class="w-full h-full object-cover" data-alt="Moony Natural Newborn diaper packaging with soft cotton textures and gentle baby bath cosmetics" src="../assets/img_07_10e6910d77.png">
+</div>
+<div class="flex flex-col max-w-[160px]">
+<span class="truncate font-medium text-on-surface" title="3 SP: Tã Moony NB 90M, Sữa tắm Chicco 500ml">3 SP: Tã Moony NB, Tắm Chicco</span>
+<span class="font-caption text-caption text-on-surface-variant">Mã SP: MOONY-NB90 + CHIC-500</span>
+</div>
+</div>
+</td>
+<td class="py-3.5 px-3">
+<div class="flex flex-col">
+<div class="flex items-center gap-1 text-secondary font-semibold">
+<span class="material-symbols-outlined text-[15px]">electric_moped</span>
+<span>Hỏa tốc 2H</span>
+</div>
+<span class="font-caption text-caption text-on-surface-variant">TX: Trần Văn Nam</span>
+</div>
+</td>
+<td class="py-3.5 px-3 text-right">
+<div class="flex flex-col items-end">
+<span class="font-price-md text-price-md text-on-surface font-bold">890.000₫</span>
+<span class="font-caption text-caption text-on-surface-variant">Tặng gấu bông Bibo</span>
+</div>
+</td>
+<td class="py-3.5 px-3">
+<div class="flex flex-col">
+<span class="inline-flex items-center gap-1 font-caption text-caption px-2 py-0.5 rounded-full bg-secondary-container text-on-secondary-container font-semibold w-fit">
+<span class="material-symbols-outlined text-[13px]">check_circle</span>
+                    Đã thanh toán
+                  </span>
+<span class="font-caption text-caption text-on-surface-variant mt-0.5">Ví MoMo E-Wallet</span>
+</div>
+</td>
+<td class="py-3.5 px-3">
+<span class="inline-flex items-center gap-1.5 px-2.5 py-1 rounded-full bg-secondary-container text-on-secondary-container font-label-sm text-label-sm font-semibold">
+<span class="material-symbols-outlined text-[14px]">done_all</span>
+                  Giao thành công
+                </span>
+</td>
+<td class="py-3.5 px-3">
+<div class="flex items-center gap-1.5 text-secondary">
+<span class="material-symbols-outlined text-[16px]">verified_user</span>
+<div class="flex flex-col">
+<span class="font-caption text-caption font-semibold leading-tight">DS. Minh Khang</span>
+<span class="text-[10px] text-on-surface-variant">Đã hoàn tất</span>
+</div>
+</div>
+</td>
+<td class="py-3.5 pr-space-md pl-3 text-right">
+<div class="flex items-center justify-end gap-1">
+<button class="px-2 py-1 rounded bg-surface-container-high text-on-surface font-label-sm text-label-sm hover:bg-surface-container-highest transition-colors" type="button">Xem</button>
+<button class="w-7 h-7 rounded hover:bg-surface-container-high flex items-center justify-center text-on-surface-variant" type="button">
+<span class="material-symbols-outlined text-[18px]">more_vert</span>
+</button>
+</div>
+</td>
+</tr>
+<!-- ROW 6 (Unchecked & Cancelled) -->
+<tr class="hover:bg-surface-container-high/40 transition-colors opacity-80">
+<td class="py-3.5 pl-space-md pr-2 text-center">
+<input class="w-4 h-4 rounded text-primary focus:ring-primary accent-primary cursor-pointer" type="checkbox">
+</td>
+<td class="py-3.5 px-3">
+<div class="flex flex-col">
+<a class="font-title-md text-title-md text-on-surface-variant line-through font-bold hover:text-primary transition-colors" href="../chi_ti_t_n_h_ng_c_p_nh_t_tr_ng_th_i_bibocare_admin/index.html">#BBC-20250518-8919</a>
+<span class="font-caption text-caption text-error font-medium">Hủy lúc 11:32:00</span>
+</div>
+</td>
+<td class="py-3.5 px-3">
+<div class="flex flex-col">
+<div class="flex items-center gap-1.5">
+<span class="font-semibold text-on-surface-variant">Mẹ Phan Thanh Hà</span>
+<span class="px-1.5 py-0.2 rounded bg-surface-container text-on-surface-variant font-caption text-caption">ĐỒNG</span>
+</div>
+<span class="font-caption text-caption text-on-surface-variant font-mono">0932 111 222 • Tân Phú</span>
+</div>
+</td>
+<td class="py-3.5 px-3">
+<div class="flex flex-col">
+<span class="font-medium text-on-surface-variant">11:20:45</span>
+<span class="font-caption text-caption text-on-surface-variant">18/05/2025</span>
+</div>
+</td>
+<td class="py-3.5 px-3">
+<div class="flex items-center gap-2">
+<div class="w-9 h-9 rounded-lg bg-surface-container overflow-hidden flex-shrink-0 grayscale opacity-60">
+<img class="w-full h-full object-cover" data-alt="FatzBaby portable bottle warmer packaging standing neatly on pastel tone table surface" src="../assets/img_48_b0538c7560.png">
+</div>
+<div class="flex flex-col max-w-[160px]">
+<span class="truncate font-medium text-on-surface-variant" title="Máy hâm sữa siêu tốc FatzBaby Mono 7">1 SP: Máy hâm sữa FatzBaby</span>
+<span class="font-caption text-caption text-on-surface-variant">Mã SP: FATZ-MONO-7</span>
+</div>
+</div>
+</td>
+<td class="py-3.5 px-3">
+<div class="flex flex-col">
+<span class="font-medium text-on-surface-variant">Giao tiêu chuẩn</span>
+<span class="font-caption text-caption text-on-surface-variant">Đã hủy điều phối</span>
+</div>
+</td>
+<td class="py-3.5 px-3 text-right">
+<div class="flex flex-col items-end">
+<span class="font-price-md text-price-md text-on-surface-variant font-bold line-through">420.000₫</span>
+<span class="font-caption text-caption text-error font-semibold">Đã hoàn tiền 100%</span>
+</div>
+</td>
+<td class="py-3.5 px-3">
+<div class="flex flex-col">
+<span class="inline-flex items-center gap-1 font-caption text-caption px-2 py-0.5 rounded-full bg-error-container text-on-error-container font-semibold w-fit">
+<span class="material-symbols-outlined text-[13px]">replay</span>
+                    Hoàn tiền VNPAY
+                  </span>
+<span class="font-caption text-caption text-on-surface-variant mt-0.5">Mã GD: #REF-9921</span>
+</div>
+</td>
+<td class="py-3.5 px-3">
+<span class="inline-flex items-center gap-1.5 px-2.5 py-1 rounded-full bg-surface-container-highest text-on-surface-variant font-label-sm text-label-sm font-semibold">
+<span class="w-2 h-2 rounded-full bg-on-surface-variant"></span>
+                  Đã hủy (Đổi địa chỉ)
+                </span>
+</td>
+<td class="py-3.5 px-3">
+<div class="flex items-center gap-1.5 text-on-surface-variant">
+<span class="material-symbols-outlined text-[16px]">check_circle_outline</span>
+<div class="flex flex-col">
+<span class="font-caption text-caption font-semibold leading-tight">Đã đối soát kho</span>
+<span class="text-[10px] text-on-surface-variant">Trả lại tồn kho</span>
+</div>
+</div>
+</td>
+<td class="py-3.5 pr-space-md pl-3 text-right">
+<div class="flex items-center justify-end gap-1">
+<button class="px-2 py-1 rounded bg-surface-container-high text-on-surface font-label-sm text-label-sm hover:bg-surface-container-highest transition-colors" type="button">Xem</button>
+<button class="w-7 h-7 rounded hover:bg-surface-container-high flex items-center justify-center text-on-surface-variant" type="button">
+<span class="material-symbols-outlined text-[18px]">more_vert</span>
+</button>
+</div>
+</td>
+</tr>
+</tbody>
+</table>
+</div>
+<!-- Table Footer & Pagination Bar -->
+<div class="flex flex-col lg:flex-row lg:items-center justify-between gap-space-md p-space-md bg-surface-container-low">
+<!-- Records info -->
+<div class="flex items-center gap-2 font-body-sm text-body-sm text-on-surface-variant">
+<span>Hiển thị <strong>1 - 6</strong> trong tổng số <strong>342</strong> đơn hàng</span>
+<span class="text-on-surface-variant/50">•</span>
+<span>(Trang 1 / 57)</span>
+</div>
+<!-- Page sizing & Pagination controls -->
+<div class="flex flex-wrap items-center gap-space-md">
+<!-- Page size picker -->
+<div class="flex items-center gap-2">
+<span class="font-label-sm text-label-sm text-on-surface-variant">Hiển thị:</span>
+<div class="relative">
+<select class="h-8 pl-2.5 pr-7 rounded bg-surface-container-lowest text-on-surface font-label-md text-label-md appearance-none focus:outline-none focus:ring-1 focus:ring-secondary shadow-sm">
+<option selected>10 dòng / trang</option>
+<option>25 dòng / trang</option>
+<option>50 dòng / trang</option>
+<option>100 dòng / trang</option>
+</select>
+<span class="material-symbols-outlined absolute right-1.5 top-1/2 -translate-y-1/2 text-[16px] text-on-surface-variant pointer-events-none">expand_more</span>
+</div>
+</div>
+<!-- Pagination nav -->
+<div class="flex items-center gap-1">
+<button class="w-8 h-8 rounded bg-surface-container-lowest text-on-surface-variant hover:text-on-surface flex items-center justify-center shadow-sm disabled:opacity-40" disabled title="Về trang đầu" type="button">
+<span class="material-symbols-outlined text-[18px]">first_page</span>
+</button>
+<button class="w-8 h-8 rounded bg-surface-container-lowest text-on-surface-variant hover:text-on-surface flex items-center justify-center shadow-sm disabled:opacity-40" disabled title="Trang trước" type="button">
+<span class="material-symbols-outlined text-[18px]">chevron_left</span>
+</button>
+<button class="w-8 h-8 rounded bg-primary text-on-primary font-title-md text-title-md font-bold flex items-center justify-center shadow-sm" type="button">
+              1
+            </button>
+<button class="w-8 h-8 rounded bg-surface-container-lowest text-on-surface hover:bg-surface-container flex items-center justify-center shadow-sm font-label-md text-label-md" type="button">
+              2
+            </button>
+<button class="w-8 h-8 rounded bg-surface-container-lowest text-on-surface hover:bg-surface-container flex items-center justify-center shadow-sm font-label-md text-label-md" type="button">
+              3
+            </button>
+<span class="px-1 text-on-surface-variant text-[14px]">...</span>
+<button class="w-8 h-8 rounded bg-surface-container-lowest text-on-surface hover:bg-surface-container flex items-center justify-center shadow-sm font-label-md text-label-md" type="button">
+              57
+            </button>
+<button class="w-8 h-8 rounded bg-surface-container-lowest text-on-surface hover:bg-surface-container flex items-center justify-center shadow-sm" title="Trang sau" type="button">
+<span class="material-symbols-outlined text-[18px]">chevron_right</span>
+</button>
+<button class="w-8 h-8 rounded bg-surface-container-lowest text-on-surface hover:bg-surface-container flex items-center justify-center shadow-sm" title="Đến trang cuối" type="button">
+<span class="material-symbols-outlined text-[18px]">last_page</span>
+</button>
+</div>
+</div>
+</div>
+</div>
+<!-- Reusable Design Spec Section: Edge States Architecture -->
+<div class="mt-space-lg space-y-space-md">
+<div class="flex items-center justify-between">
+<div>
+<h2 class="font-headline-sm text-headline-sm text-on-surface flex items-center gap-2">
+<span class="material-symbols-outlined text-primary text-[22px]">developer_board</span>
+<span>Quy Chuẩn Các Trạng Thái Biên Của Bảng Dữ Liệu (Edge States Architecture)</span>
+</h2>
+<p class="font-body-sm text-body-sm text-on-surface-variant">
+            Mẫu component chuẩn áp dụng đồng bộ cho các màn hình Danh mục (07), Quản lý Kho (08), Quản lý Đơn hàng (09) và Khách hàng (10).
+          </p>
+</div>
+<span class="px-3 py-1 rounded-full bg-surface-container-highest text-on-surface-variant font-label-sm text-label-sm">
+          Design System v2.4 Spec
+        </span>
+</div>
+<div class="grid grid-cols-1 md:grid-cols-3 gap-space-md">
+<!-- Spec State A: Empty State -->
+<div class="bg-surface-container-lowest rounded-xl p-space-lg shadow-sm flex flex-col items-center text-center space-y-space-sm relative overflow-hidden">
+<div class="absolute top-3 left-3 px-2 py-0.5 rounded bg-surface-container font-caption text-caption text-on-surface-variant font-mono">
+            State A: Empty State
+          </div>
+<div class="w-16 h-16 rounded-full bg-secondary-container/40 flex items-center justify-center text-secondary mt-4">
+<span class="material-symbols-outlined text-[32px]">inventory_2</span>
+</div>
+<div class="space-y-1">
+<h3 class="font-title-md text-title-md text-on-surface font-bold">Không tìm thấy đơn hàng phù hợp</h3>
+<p class="font-body-sm text-body-sm text-on-surface-variant max-w-xs">
+              Không có dữ liệu trùng khớp với bộ lọc hiện tại. Hãy thử thay đổi khoảng thời gian hoặc từ khóa tìm kiếm.
+            </p>
+</div>
+<button class="px-4 py-2 rounded-lg bg-surface-container-high text-on-surface font-label-md text-label-md hover:bg-surface-container-highest transition-colors flex items-center gap-1.5 shadow-sm" type="button">
+<span class="material-symbols-outlined text-[16px]">restart_alt</span>
+<span>Đặt lại tất cả bộ lọc</span>
+</button>
+</div>
+<!-- Spec State B: Loading Skeleton State -->
+<div class="bg-surface-container-lowest rounded-xl p-space-lg shadow-sm flex flex-col space-y-space-sm relative overflow-hidden">
+<div class="flex items-center justify-between mb-2">
+<span class="px-2 py-0.5 rounded bg-surface-container font-caption text-caption text-on-surface-variant font-mono">
+              State B: Skeleton Loading
+            </span>
+<div class="flex items-center gap-1.5 text-secondary font-caption text-caption">
+<span class="w-2 h-2 rounded-full bg-secondary animate-pulse"></span>
+              Đang đồng bộ dữ liệu...
+            </div>
+</div>
+<div class="space-y-3 w-full animate-pulse">
+<div class="h-4 bg-surface-container-high rounded-full w-3/4"></div>
+<div class="h-9 bg-surface-container-low rounded-lg w-full"></div>
+<div class="space-y-2 pt-2">
+<div class="h-3 bg-surface-container rounded-full w-full"></div>
+<div class="h-3 bg-surface-container rounded-full w-5/6"></div>
+<div class="h-3 bg-surface-container rounded-full w-4/6"></div>
+<div class="h-3 bg-surface-container rounded-full w-full"></div>
+</div>
+<div class="flex items-center justify-between pt-3">
+<div class="h-6 w-24 bg-surface-container rounded-md"></div>
+<div class="h-6 w-16 bg-surface-container rounded-md"></div>
+</div>
+</div>
+</div>
+<!-- Spec State C: API Error State -->
+<div class="bg-surface-container-lowest rounded-xl p-space-lg shadow-sm flex flex-col items-center text-center space-y-space-sm relative overflow-hidden">
+<div class="absolute top-3 left-3 px-2 py-0.5 rounded bg-error-container text-on-error-container font-caption text-caption font-mono">
+            State C: Error State
+          </div>
+<div class="w-16 h-16 rounded-full bg-error-container text-error flex items-center justify-center mt-4">
+<span class="material-symbols-outlined text-[32px]">cloud_off</span>
+</div>
+<div class="space-y-1">
+<h3 class="font-title-md text-title-md text-on-surface font-bold">Mất kết nối máy chủ điều phối</h3>
+<p class="font-body-sm text-body-sm text-on-surface-variant max-w-xs">
+              Mã lỗi <span class="font-mono text-tertiary">#ERR_DISPATCH_TIMEOUT_503</span>. Dữ liệu thời gian thực tạm dừng đồng bộ.
+            </p>
+</div>
+<button class="px-4 py-2 rounded-lg bg-primary text-on-primary font-label-md text-label-md hover:bg-primary-container shadow-sm transition-colors flex items-center gap-1.5" type="button">
+<span class="material-symbols-outlined text-[16px]">refresh</span>
+<span>Thử lại kết nối</span>
+</button>
+</div>
+</div>
+</div>
+</div>
+</div></main></div><script id="bibocare-proto-runtime">
+(function(){
+  if(window.__biboAdminProtoInit) return; window.__biboAdminProtoInit = true;
+  function toast(msg){
+    var el = document.getElementById('bibo-proto-toast');
+    if(!el){
+      el = document.createElement('div');
+      el.id = 'bibo-proto-toast';
+      el.style.cssText = 'position:fixed;bottom:24px;right:24px;z-index:9999;background:#0f172a;color:#fff;padding:12px 18px;border-radius:12px;font-size:13px;font-weight:500;box-shadow:0 10px 25px rgba(0,0,0,0.2);transition:opacity .2s ease;';
+      document.body.appendChild(el);
+    }
+    el.textContent = msg;
+    el.style.opacity = '1';
+    clearTimeout(window.__biboToastTimer);
+    window.__biboToastTimer = setTimeout(function(){ el.style.opacity='0'; }, 3000);
+  }
+  // Live table search filter
+  document.querySelectorAll('input[type="search"], input[placeholder*="Tìm"]').forEach(function(inp){
+    inp.addEventListener('input', function(){
+      var q = inp.value.trim().toLowerCase();
+      document.querySelectorAll('tbody tr').forEach(function(tr){
+        tr.style.display = !q || tr.innerText.toLowerCase().includes(q) ? '' : 'none';
+      });
+    });
+  });
+  // Select-all checkbox
+  document.querySelectorAll('thead input[type="checkbox"]').forEach(function(cb){
+    cb.addEventListener('change', function(){
+      var tbl = cb.closest('table');
+      if(tbl) tbl.querySelectorAll('tbody input[type="checkbox"]').forEach(function(rcb){ rcb.checked = cb.checked; });
+    });
+  });
+  document.addEventListener('click', function(e){
+    var btn = e.target.closest('button');
+    if(!btn) return;
+    var txt = (btn.innerText || '').trim().toLowerCase();
+    if(txt.includes('duyệt') || txt.includes('phê duyệt')) toast('Đã phê duyệt bản ghi thành công');
+    else if(txt.includes('từ chối')) toast('Đã từ chối bản ghi');
+    else if(txt.includes('lưu') || txt.includes('xuất bản')) toast('Đã lưu thay đổi thành công');
+    else if(txt.includes('xuất báo cáo') || txt.includes('xuất dữ liệu')) toast('Đang xuất dữ liệu báo cáo...');
+  });
+})();
+</script><style id="bibocare-admin-shell-css">
+  aside.bibo-aside-transition, header.bibo-header-transition, .bibo-main-transition {
+    transition: all 0.22s cubic-bezier(0.4, 0, 0.2, 1);
+  }
+  body.bibo-sidebar-collapsed aside {
+    width: 72px !important;
+  }
+  body.bibo-sidebar-collapsed aside .bibo-hide-collapsed,
+  body.bibo-sidebar-collapsed aside nav span:not(.material-symbols-outlined),
+  body.bibo-sidebar-collapsed aside nav p,
+  body.bibo-sidebar-collapsed aside > div > div:first-child span:not(.material-symbols-outlined),
+  body.bibo-sidebar-collapsed aside > div > div:last-child span:not(.material-symbols-outlined),
+  body.bibo-sidebar-collapsed aside .rounded-full.px-2,
+  body.bibo-sidebar-collapsed aside .rounded-full.px-1\.5 {
+    display: none !important;
+  }
+  body.bibo-sidebar-collapsed aside nav a {
+    justify-content: center !important;
+    padding-left: 0 !important;
+    padding-right: 0 !important;
+  }
+  body.bibo-sidebar-collapsed header {
+    left: 72px !important;
+  }
+  body.bibo-sidebar-collapsed .pl-\[260px\] {
+    padding-left: 72px !important;
+  }
+  @keyframes biboPopIn {
+    from { opacity: 0; transform: translateY(-6px) scale(0.98); }
+    to { opacity: 1; transform: translateY(0) scale(1); }
+  }
+  .bibo-popover {
+    animation: biboPopIn 0.16s ease-out;
+  }
+</style>
+<script id="bibocare-admin-runtime">
+(function(){
+  if(window.__biboAdminRuntimeInit) return;
+  window.__biboAdminRuntimeInit = true;
+
+  function toast(msg, type){
+    var el = document.getElementById('bibo-proto-toast');
+    if(!el){
+      el = document.createElement('div');
+      el.id = 'bibo-proto-toast';
+      el.style.cssText = 'position:fixed;bottom:24px;right:24px;z-index:999999;background:#0f172a;color:#fff;padding:12px 18px;border-radius:12px;font-size:13px;font-weight:600;box-shadow:0 10px 25px rgba(0,0,0,0.2);transition:opacity .2s ease;display:flex;align-items:center;gap:8px;max-width:360px;';
+      document.body.appendChild(el);
+    }
+    el.style.background = type === 'error' ? '#b91c1c' : (type === 'success' ? '#047857' : '#0f172a');
+    el.textContent = msg;
+    el.style.opacity = '1';
+    clearTimeout(window.__biboToastTimer);
+    window.__biboToastTimer = setTimeout(function(){ el.style.opacity='0'; }, 3000);
+  }
+  window.biboToast = toast;
+
+  // 1. Sidebar Collapse Toggle
+  var aside = document.querySelector('aside');
+  var header = document.querySelector('header');
+  if(aside) aside.classList.add('bibo-aside-transition');
+  if(header) header.classList.add('bibo-header-transition');
+  document.querySelectorAll('.pl-\\[260px\\]').forEach(function(el){ el.classList.add('bibo-main-transition'); });
+
+  var menuBtn = null;
+  if(header){
+    header.querySelectorAll('button').forEach(function(b){
+      if((b.textContent || '').includes('menu_open') || (b.textContent || '').trim() === 'menu'){
+        menuBtn = b;
+      }
+    });
+  }
+  if(menuBtn){
+    if(localStorage.getItem('bibo_admin_collapsed') === '1'){
+      document.body.classList.add('bibo-sidebar-collapsed');
+      var ic = menuBtn.querySelector('.material-symbols-outlined');
+      if(ic) ic.textContent = 'menu';
+    }
+    menuBtn.addEventListener('click', function(e){
+      e.stopPropagation();
+      var collapsed = document.body.classList.toggle('bibo-sidebar-collapsed');
+      localStorage.setItem('bibo_admin_collapsed', collapsed ? '1' : '0');
+      var ic = menuBtn.querySelector('.material-symbols-outlined');
+      if(ic) ic.textContent = collapsed ? 'menu' : 'menu_open';
+    });
+  }
+
+  // 2. Popover manager (explicit inline display so it never depends on Tailwind JIT)
+  function closeAllPopovers(exceptId){
+    document.querySelectorAll('.bibo-admin-popover').forEach(function(p){
+      if(!exceptId || p.id !== exceptId) p.style.display = 'none';
+    });
+  }
+  document.addEventListener('click', function(e){
+    if(!e.target.closest('.bibo-admin-popover') && !e.target.closest('[data-bibo-popover-trigger]')){
+      closeAllPopovers();
+    }
+  });
+
+  // 3. Header Search + Ctrl+K Quick Jump
+  var ADMIN_ROUTES = [
+    { label: 'Tổng quan quản trị', sub: 'Dashboard & KPI thời gian thực', href: '../t_ng_quan_qu_n_tr_bibocare_admin/index.html', icon: 'dashboard' },
+    { label: 'Danh sách Sản phẩm', sub: 'Quản lý mặt hàng, giá bán, tồn kho', href: '../qu_n_l_s_n_ph_m_bibocare_admin/index.html', icon: 'inventory_2' },
+    { label: 'Thêm / Sửa Sản phẩm', sub: 'Trình chỉnh sửa sản phẩm', href: '../th_m_qu_n_tr_chi_ti_t_s_n_ph_m_bibocare_admin/index.html', icon: 'add_box' },
+    { label: 'Quản lý Kho & Nhập xuất', sub: 'Tồn kho, lô hạn sử dụng', href: '../qu_n_l_kho_h_ng_bi_n_ng_t_n_bibocare_admin/index.html', icon: 'warehouse' },
+    { label: 'Quản lý Đơn hàng', sub: 'Xử lý, duyệt & điều phối đơn', href: '../qu_n_l_n_h_ng_bibocare_admin/index.html', icon: 'shopping_bag' },
+    { label: 'Vận chuyển & Giao nhận', sub: 'Theo dõi đơn vị vận chuyển', href: '../qu_n_l_v_n_chuy_n_bibocare_admin/index.html', icon: 'local_shipping' },
+    { label: 'Đổi trả & Hoàn tiền', sub: 'Yêu cầu trả hàng hoàn tiền', href: '../qu_n_l_y_u_c_u_i_tr_bibocare_admin/index.html', icon: 'assignment_return' },
+    { label: 'Quản lý Khách hàng', sub: 'Hồ sơ & phân hạng thành viên', href: '../qu_n_l_kh_ch_h_ng_bibocare_admin/index.html', icon: 'group' },
+    { label: 'Đánh giá & Kiểm duyệt', sub: 'Phê duyệt nhận xét khách hàng', href: '../qu_n_l_nh_gi_s_n_ph_m_bibocare_admin/index.html', icon: 'reviews' },
+    { label: 'Tư vấn Dược sĩ & CSKH', sub: 'Ticket hỗ trợ y tế & khiếu nại', href: '../qu_n_l_y_u_c_u_h_tr_bibocare_admin/index.html', icon: 'support_agent' },
+    { label: 'Khuyến mãi & Voucher', sub: 'Mã giảm giá & điều kiện áp dụng', href: '../qu_n_l_m_gi_m_gi_bibocare_admin/index.html', icon: 'confirmation_number' },
+    { label: 'Chiến dịch Flash Sale', sub: 'Quản lý chiến dịch khuyến mãi', href: '../qu_n_l_ch_ng_tr_nh_khuy_n_m_i_bibocare_admin/index.html', icon: 'campaign' },
+    { label: 'Cẩm nang & Tin tức', sub: 'Bài viết chuyên gia Mẹ & Bé', href: '../qu_n_l_b_i_vi_t_c_m_nang_bibocare_admin/index.html', icon: 'article' },
+    { label: 'Báo cáo & Thống kê', sub: 'Phân tích doanh thu & tăng trưởng', href: '../b_o_c_o_doanh_thu_b_n_h_ng_bibocare_admin/index.html', icon: 'bar_chart' },
+    { label: 'Cài đặt Hệ thống', sub: 'Thiết lập chung & duyệt yêu cầu', href: '../tr_ng_th_i_t_ng_t_c_ph_n_quy_n_bibocare_admin/index.html', icon: 'settings' },
+    { label: 'Nhật ký vận hành', sub: 'Lịch sử thao tác quản trị viên', href: '../nh_t_k_ho_t_ng_h_th_ng_bibocare_admin/index.html', icon: 'history' }
+  ];
+
+  var headerSearch = header ? header.querySelector('input[type="text"], input[type="search"]') : null;
+  if(headerSearch){
+    var searchWrap = headerSearch.parentElement;
+    searchWrap.style.position = 'relative';
+    var searchPop = document.createElement('div');
+    searchPop.id = 'bibo-header-search-pop';
+    searchPop.className = 'bibo-admin-popover bibo-popover';
+    searchPop.style.cssText = 'display:none;position:absolute;left:0;right:0;top:46px;background:#fff;border-radius:16px;box-shadow:0 20px 40px rgba(0,0,0,0.15);border:1px solid #e2e8f0;overflow:hidden;z-index:99999;';
+    searchWrap.appendChild(searchPop);
+    headerSearch.setAttribute('data-bibo-popover-trigger', '1');
+
+    function renderSearchPop(q){
+      var ql = (q || '').trim().toLowerCase();
+      var matches = ADMIN_ROUTES.filter(function(r){
+        return !ql || r.label.toLowerCase().includes(ql) || r.sub.toLowerCase().includes(ql);
+      }).slice(0, 6);
+      var html = '<div style="padding:8px 14px;background:#f8fafc;border-bottom:1px solid #f1f5f9;font-size:11px;font-weight:700;text-transform:uppercase;color:#94a3b8;display:flex;justify-content:space-between;"><span>Đi nhanh tới phân hệ</span><span>↵ Enter để mở</span></div><div style="max-height:280px;overflow-y:auto;">';
+      if(matches.length === 0){
+        html += '<div style="padding:12px 16px;font-size:12px;color:#64748b;">Không tìm thấy phân hệ — đang lọc bảng hiện tại theo "' + ql + '"</div>';
+      } else {
+        matches.forEach(function(m){
+          html += '<a href="' + m.href + '" style="display:flex;align-items:center;gap:12px;padding:10px 16px;text-decoration:none;border-bottom:1px solid #f8fafc;color:#1e293b;">'
+            + '<span class="material-symbols-outlined" style="font-size:18px;color:#a43245;">' + m.icon + '</span>'
+            + '<div style="flex:1;min-width:0;"><div style="font-size:12px;font-weight:700;color:#1e293b;">' + m.label + '</div><div style="font-size:11px;color:#64748b;">' + m.sub + '</div></div>'
+            + '<span class="material-symbols-outlined" style="font-size:16px;color:#94a3b8;">arrow_forward</span></a>';
+        });
+      }
+      html += '</div>';
+      searchPop.innerHTML = html;
+      searchPop.style.display = 'block';
+    }
+
+    headerSearch.addEventListener('focus', function(){
+      closeAllPopovers('bibo-header-search-pop');
+      renderSearchPop(headerSearch.value);
+    });
+    headerSearch.addEventListener('input', function(){
+      renderSearchPop(headerSearch.value);
+      var q = headerSearch.value.trim().toLowerCase();
+      document.querySelectorAll('tbody tr').forEach(function(tr){
+        tr.style.display = !q || tr.innerText.toLowerCase().includes(q) ? '' : 'none';
+      });
+    });
+    headerSearch.addEventListener('keydown', function(e){
+      if(e.key === 'Enter'){
+        var firstLink = searchPop.querySelector('a');
+        if(firstLink && headerSearch.value.trim()) firstLink.click();
+      } else if(e.key === 'Escape'){
+        searchPop.style.display = 'none';
+        headerSearch.blur();
+      }
+    });
+    document.addEventListener('keydown', function(e){
+      if((e.ctrlKey || e.metaKey) && e.key.toLowerCase() === 'k'){
+        e.preventDefault();
+        headerSearch.focus();
+      }
+    });
+  }
+
+  // 4. Header Notification Bell, Help, and Account Dropdown
+  if(header){
+    var notifBtn = null, helpBtn = null, acctEl = null;
+    header.querySelectorAll('button').forEach(function(b){
+      var t = (b.textContent || '').trim();
+      if(t.includes('notifications')) notifBtn = b;
+      else if(t.includes('help')) helpBtn = b;
+    });
+    acctEl = document.getElementById('bibo-acct-btn');
+    if(!acctEl){
+      header.querySelectorAll('button, div').forEach(function(d){
+        var txt = (d.textContent || '').replace(/\s+/g, ' ');
+        if(txt.includes('Dược sĩ') && txt.includes('Trần Thu Hằng') && d.querySelector('.rounded-full') && txt.includes('expand_more')){
+          if(!acctEl || txt.length < acctEl.textContent.length) acctEl = d;
+        }
+      });
+    }
+
+    if(notifBtn){
+      notifBtn.setAttribute('data-bibo-popover-trigger', '1');
+      notifBtn.style.cursor = 'pointer';
+      var notifPop = document.createElement('div');
+      notifPop.id = 'bibo-notif-pop';
+      notifPop.className = 'bibo-admin-popover bibo-popover';
+      notifPop.style.cssText = 'display:none;position:fixed;top:68px;right:140px;width:360px;max-width:calc(100vw - 24px);background:#fff;border-radius:18px;box-shadow:0 24px 48px rgba(0,0,0,0.18);border:1px solid #e2e8f0;overflow:hidden;z-index:99999;';
+      notifPop.innerHTML = ''
+        + '<div style="padding:12px 16px;background:#f8fafc;border-bottom:1px solid #f1f5f9;display:flex;align-items:center;justify-content:space-between;">'
+        + '  <span style="font-size:12px;font-weight:700;color:#1e293b;">Thông báo vận hành (5 mới)</span>'
+        + '  <button type="button" id="bibo-mark-all-read" style="font-size:11px;font-weight:600;color:#a43245;background:none;border:none;cursor:pointer;">Đánh dấu đã đọc</button>'
+        + '</div>'
+        + '<div style="max-height:320px;overflow-y:auto;">'
+        + '  <a href="../qu_n_l_n_h_ng_bibocare_admin/index.html" style="display:flex;align-items:flex-start;gap:10px;padding:12px 16px;text-decoration:none;border-bottom:1px solid #f8fafc;">'
+        + '    <span class="bibo-unread-dot" style="width:8px;height:8px;border-radius:999px;background:#e11d48;margin-top:5px;flex-shrink:0;"></span>'
+        + '    <div><div style="font-size:12px;font-weight:700;color:#1e293b;">12 đơn hàng mới cần điều phối gấp</div><div style="font-size:11px;color:#64748b;margin-top:2px;">Đơn #BB-20250518-092 vừa thanh toán VietQR • 2 phút trước</div></div>'
+        + '  </a>'
+        + '  <a href="../qu_n_l_kho_h_ng_bi_n_ng_t_n_bibocare_admin/index.html" style="display:flex;align-items:flex-start;gap:10px;padding:12px 16px;text-decoration:none;border-bottom:1px solid #f8fafc;">'
+        + '    <span class="bibo-unread-dot" style="width:8px;height:8px;border-radius:999px;background:#f59e0b;margin-top:5px;flex-shrink:0;"></span>'
+        + '    <div><div style="font-size:12px;font-weight:700;color:#1e293b;">Cảnh báo tồn kho dưới định mức</div><div style="font-size:11px;color:#64748b;margin-top:2px;">Sữa Aptamil Profutura số 1 chỉ còn 8 hộp • 14 phút trước</div></div>'
+        + '  </a>'
+        + '  <a href="../qu_n_l_y_u_c_u_h_tr_bibocare_admin/index.html" style="display:flex;align-items:flex-start;gap:10px;padding:12px 16px;text-decoration:none;border-bottom:1px solid #f8fafc;">'
+        + '    <span class="bibo-unread-dot" style="width:8px;height:8px;border-radius:999px;background:#0d9488;margin-top:5px;flex-shrink:0;"></span>'
+        + '    <div><div style="font-size:12px;font-weight:700;color:#1e293b;">Yêu cầu tư vấn Dược sĩ khẩn</div><div style="font-size:11px;color:#64748b;margin-top:2px;">Mẹ Bé Bông hỏi liều Vitamin D3K2 cho trẻ 3 tháng • 26 phút trước</div></div>'
+        + '  </a>'
+        + '  <a href="../qu_n_l_nh_gi_s_n_ph_m_bibocare_admin/index.html" style="display:flex;align-items:flex-start;gap:10px;padding:12px 16px;text-decoration:none;">'
+        + '    <span class="bibo-unread-dot" style="width:8px;height:8px;border-radius:999px;background:#6366f1;margin-top:5px;flex-shrink:0;"></span>'
+        + '    <div><div style="font-size:12px;font-weight:700;color:#1e293b;">18 đánh giá sản phẩm đang chờ duyệt</div><div style="font-size:11px;color:#64748b;margin-top:2px;">Có 2 đánh giá kèm ảnh thực tế • 1 giờ trước</div></div>'
+        + '  </a>'
+        + '</div>'
+        + '<a href="../nh_t_k_ho_t_ng_h_th_ng_bibocare_admin/index.html" style="display:block;text-align:center;padding:10px;background:#f8fafc;border-top:1px solid #f1f5f9;font-size:12px;font-weight:700;color:#334155;text-decoration:none;">Xem toàn bộ nhật ký hoạt động →</a>';
+      document.body.appendChild(notifPop);
+      notifBtn.addEventListener('click', function(e){
+        e.stopPropagation();
+        var isOpen = notifPop.style.display === 'block';
+        closeAllPopovers('bibo-notif-pop');
+        notifPop.style.display = isOpen ? 'none' : 'block';
+      });
+      notifPop.querySelector('#bibo-mark-all-read').addEventListener('click', function(){
+        notifPop.querySelectorAll('.bibo-unread-dot').forEach(function(d){ d.style.opacity = '0.25'; });
+        var badge = notifBtn.querySelector('span:last-child');
+        if(badge && !badge.classList.contains('material-symbols-outlined')) badge.textContent = '0';
+        toast('Đã đánh dấu tất cả thông báo là đã đọc', 'success');
+      });
+    }
+
+    if(helpBtn){
+      helpBtn.setAttribute('data-bibo-popover-trigger', '1');
+      helpBtn.style.cursor = 'pointer';
+      var helpPop = document.createElement('div');
+      helpPop.id = 'bibo-help-pop';
+      helpPop.className = 'bibo-admin-popover bibo-popover';
+      helpPop.style.cssText = 'display:none;position:fixed;top:68px;right:88px;width:288px;background:#fff;border-radius:18px;box-shadow:0 24px 48px rgba(0,0,0,0.18);border:1px solid #e2e8f0;padding:16px;z-index:99999;';
+      helpPop.innerHTML = ''
+        + '<div style="font-size:12px;font-weight:700;color:#1e293b;margin-bottom:10px;">Trợ giúp Quản trị BiboCare</div>'
+        + '<div style="font-size:12px;color:#475569;display:flex;flex-direction:column;gap:8px;">'
+        + '  <div style="display:flex;justify-content:space-between;"><span>Tìm kiếm nhanh</span><kbd style="padding:2px 6px;background:#f1f5f9;border-radius:6px;font-size:10px;font-family:monospace;">Ctrl + K</kbd></div>'
+        + '  <div style="display:flex;justify-content:space-between;"><span>Trạng thái hệ thống</span><span style="color:#059669;font-weight:600;">● Hoạt động tốt</span></div>'
+        + '  <div style="display:flex;justify-content:space-between;"><span>Hotline kỹ thuật</span><span style="font-weight:600;">1900 636 888</span></div>'
+        + '</div>'
+        + '<div style="margin-top:12px;padding-top:10px;border-top:1px solid #f1f5f9;display:flex;justify-content:space-between;font-size:12px;">'
+        + '  <a href="../tr_ng_th_i_t_ng_t_c_ph_n_quy_n_bibocare_admin/index.html" style="font-weight:600;color:#a43245;text-decoration:none;">Cài đặt hệ thống</a>'
+        + '  <a href="../nh_t_k_ho_t_ng_h_th_ng_bibocare_admin/index.html" style="font-weight:600;color:#475569;text-decoration:none;">Nhật ký</a>'
+        + '</div>';
+      document.body.appendChild(helpPop);
+      helpBtn.addEventListener('click', function(e){
+        e.stopPropagation();
+        var isOpen = helpPop.style.display === 'block';
+        closeAllPopovers('bibo-help-pop');
+        helpPop.style.display = isOpen ? 'none' : 'block';
+      });
+    }
+
+    if(acctEl){
+      acctEl.style.cursor = 'pointer';
+      acctEl.setAttribute('data-bibo-popover-trigger', '1');
+      var acctPop = document.createElement('div');
+      acctPop.id = 'bibo-acct-pop';
+      acctPop.className = 'bibo-admin-popover bibo-popover';
+      acctPop.style.cssText = 'display:none;position:fixed;top:68px;right:20px;width:256px;background:#fff;border-radius:18px;box-shadow:0 24px 48px rgba(0,0,0,0.18);border:1px solid #e2e8f0;overflow:hidden;z-index:99999;';
+      acctPop.innerHTML = ''
+        + '<div style="padding:12px 16px;background:#f8fafc;border-bottom:1px solid #f1f5f9;">'
+        + '  <div style="font-size:12px;font-weight:700;color:#1e293b;">Dược sĩ Trần Thu Hằng</div>'
+        + '  <div style="font-size:11px;color:#64748b;">Admin • hang.tran@bibocare.vn</div>'
+        + '</div>'
+        + '<div style="padding:6px 0;font-size:12px;">'
+        + '  <a href="../tr_ng_th_i_t_ng_t_c_ph_n_quy_n_bibocare_admin/index.html" style="display:flex;align-items:center;gap:10px;padding:9px 16px;color:#334155;text-decoration:none;"><span class="material-symbols-outlined" style="font-size:17px;color:#64748b;">settings</span>Cài đặt &amp; Hồ sơ</a>'
+        + '  <a href="../qu_n_l_t_i_kho_n_nh_n_vi_n_bibocare_admin/index.html" style="display:flex;align-items:center;gap:10px;padding:9px 16px;color:#334155;text-decoration:none;"><span class="material-symbols-outlined" style="font-size:17px;color:#64748b;">badge</span>Nhân sự &amp; Phân quyền</a>'
+        + '  <a href="../nh_t_k_ho_t_ng_h_th_ng_bibocare_admin/index.html" style="display:flex;align-items:center;gap:10px;padding:9px 16px;color:#334155;text-decoration:none;"><span class="material-symbols-outlined" style="font-size:17px;color:#64748b;">history</span>Nhật ký vận hành</a>'
+        + '  <a href="../trang_ch_desktop_bibocare/index.html" style="display:flex;align-items:center;gap:10px;padding:9px 16px;color:#334155;text-decoration:none;"><span class="material-symbols-outlined" style="font-size:17px;color:#64748b;">storefront</span>Về Cửa Hàng BiboCare</a>'
+        + '</div>'
+        + '<div style="border-top:1px solid #f1f5f9;padding:6px 0;font-size:12px;">'
+        + '  <a href="../ng_nh_p_desktop_bibocare/index.html" style="display:flex;align-items:center;gap:10px;padding:9px 16px;color:#e11d48;font-weight:600;text-decoration:none;"><span class="material-symbols-outlined" style="font-size:17px;">logout</span>Đăng xuất</a>'
+        + '</div>';
+      document.body.appendChild(acctPop);
+      acctEl.addEventListener('click', function(e){
+        e.stopPropagation();
+        var isOpen = acctPop.style.display === 'block';
+        closeAllPopovers('bibo-acct-pop');
+        acctPop.style.display = isOpen ? 'none' : 'block';
+      });
+    }
+  }
+
+  // 5. Table live search for any page-level search input
+  document.querySelectorAll('input[type="search"], input[placeholder*="Tìm"]').forEach(function(inp){
+    if(inp === headerSearch) return;
+    inp.addEventListener('input', function(){
+      var q = inp.value.trim().toLowerCase();
+      document.querySelectorAll('tbody tr').forEach(function(tr){
+        tr.style.display = !q || tr.innerText.toLowerCase().includes(q) ? '' : 'none';
+      });
+    });
+  });
+
+  // 6. Select-all checkbox
+  document.querySelectorAll('thead input[type="checkbox"]').forEach(function(cb){
+    cb.addEventListener('change', function(){
+      var tbl = cb.closest('table');
+      if(tbl) tbl.querySelectorAll('tbody input[type="checkbox"]').forEach(function(rcb){
+        if(rcb.closest('tr').style.display !== 'none') rcb.checked = cb.checked;
+      });
+    });
+  });
+
+  // 7. Scoped safe button feedback
+  document.addEventListener('click', function(e){
+    var btn = e.target.closest('button');
+    if(!btn || btn.hasAttribute('data-bibo-handled')) return;
+    var txt = (btn.innerText || '').trim().toLowerCase();
+    if(/\(\d+[\d.,]*\)/.test(txt) || btn.closest('[role="tablist"]') || btn.hasAttribute('data-tab')) return;
+    if(txt === 'lưu thay đổi' || txt === 'lưu cài đặt' || txt === 'lưu cấu hình' || txt === 'lưu' || txt === 'xuất bản'){
+      toast('Đã lưu thay đổi thành công', 'success');
+    } else if(txt.includes('xuất báo cáo') || txt.includes('xuất dữ liệu') || txt.includes('xuất excel')){
+      toast('Đang xuất tệp dữ liệu báo cáo...', 'success');
+    }
+  });
+})();
+</script>
+
+
+<script src="../demo-nav.js"></script>
+</body></html>
