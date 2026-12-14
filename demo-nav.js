@@ -31,22 +31,26 @@
     });
   }
 
-  // 2. Show Admin switch button only on Customer Portal pages
+  // 2. Show Admin switch button fixed in the Top Utility Bar (top-right) on Customer Portal pages
   if (cur.includes('admin')) return;
 
   const link = document.createElement('a');
   link.href = '../t_ng_quan_qu_n_tr_bibocare_admin/index.html';
   link.textContent = 'Quản trị Admin ↗';
   link.title = 'Chuyển sang Cổng Quản Trị BiboCare Admin';
-  link.style.cssText =
-    "position:fixed;bottom:16px;left:16px;z-index:99999;background:#A43245;color:#fff;text-decoration:none;border-radius:9999px;padding:8px 14px;font:600 13px/1 'Plus Jakarta Sans',sans-serif;box-shadow:0 6px 20px rgba(0,0,0,.2);opacity:.9;transition:opacity .2s,transform .2s;";
-  link.addEventListener('mouseenter', () => {
-    link.style.opacity = '1';
-    link.style.transform = 'translateY(-1px)';
-  });
-  link.addEventListener('mouseleave', () => {
-    link.style.opacity = '0.9';
-    link.style.transform = 'none';
-  });
-  document.body.appendChild(link);
+
+  const topBarRow = document.querySelector('header > div:first-child > div');
+  if (topBarRow && topBarRow.children.length >= 2) {
+    link.style.cssText =
+      "display:inline-flex;align-items:center;gap:4px;background:#A43245;color:#fff;text-decoration:none;border-radius:9999px;padding:3px 10px;font:600 11px/1.3 'Plus Jakarta Sans',sans-serif;white-space:nowrap;transition:opacity .2s;";
+    link.addEventListener('mouseenter', () => { link.style.opacity = '0.88'; });
+    link.addEventListener('mouseleave', () => { link.style.opacity = '1'; });
+    topBarRow.lastElementChild.appendChild(link);
+  } else {
+    link.style.cssText =
+      "position:fixed;top:12px;right:16px;z-index:99999;background:#A43245;color:#fff;text-decoration:none;border-radius:9999px;padding:6px 12px;font:600 12px/1 'Plus Jakarta Sans',sans-serif;box-shadow:0 4px 12px rgba(0,0,0,.15);transition:opacity .2s;";
+    link.addEventListener('mouseenter', () => { link.style.opacity = '0.88'; });
+    link.addEventListener('mouseleave', () => { link.style.opacity = '1'; });
+    document.body.appendChild(link);
+  }
 })();
